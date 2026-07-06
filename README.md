@@ -1,4 +1,5 @@
-##CRUD Projesi
+## CRUD Projesi
+
 Auth destekli, hem MSSQL hem MongoDB üzerinde CRUD işlemleri yapabilen,
 Docker Compose ile ayağa kalkan uçtan uca web uygulaması.
 
