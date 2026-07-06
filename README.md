@@ -64,6 +64,3 @@ istersen `docker compose down -v`).
   - [x] Backend Dockerfile
   - [x] Frontend Dockerfile
   - [x] docker-compose.yml tamamlama
-- [ ] **Faz 6 — Temizlik ve teslim**
-  - [ ] Kod temizliği
-  - [ ] Zip'leyip teslim
